@@ -1,4 +1,5 @@
 Welcome to the pybufr-ecmwf wiki!
 
-This repository is a clone of the google-code one at https://code.google.com/p/pybufr-ecmwf/ where you can find documentation and lists of issues as well. If I like this github I may move the project to github completely.
+This github repository is the only site used for development of this module.
+The older project locations at google-code and sourceforge have been removed. Please dont use these anymore.
 
